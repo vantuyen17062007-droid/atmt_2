@@ -1,0 +1,149 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ôn tập An toàn và môi trường công nghiệp</title>
+<style>:root{color-scheme:light dark;--bg:#f2f4f3;--c:#fff;--t:#17211d;--l:#c3ccc8;--ok:#cdeed8;--no:#f8d0cc}@media(prefers-color-scheme:dark){:root{--bg:#141a18;--c:#1f2724;--t:#e8efeb;--l:#43504a;--ok:#1d5434;--no:#6b2a25}}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.55 system-ui,sans-serif}body:before{content:"";display:block;height:14px;background:repeating-linear-gradient(135deg,#f5c400 0 16px,#222 16px 32px)}main{max-width:720px;margin:auto;padding:16px}h1{font-size:1.5rem;line-height:1.25}
+button{font:inherit;color:inherit;background:var(--c);border:2px solid var(--l);border-radius:6px;padding:10px 14px;cursor:pointer}button.o{display:block;width:100%;text-align:left;margin:8px 0}button.on{border-color:#d9a900;font-weight:700}button:focus-visible{outline:3px solid #2b7fd4}.ok{background:var(--ok)!important;border-color:#2a9d55!important}.no{background:var(--no)!important;border-color:#cf4a3e!important}nav{display:flex;flex-wrap:wrap;gap:8px}</style>
+<main><h1>Ôn tập An toàn và môi trường công nghiệp</h1><nav id="n"></nav><p><label><input type="checkbox" id="mx" checked> Trộn câu hỏi</label></p><p><button id="ex">Thi thử 40 câu, 60 phút</button></p><p id="tm" style="position:sticky;top:0;background:var(--bg);font-size:1.4rem;font-weight:700"></p><p id="s" aria-live="polite"></p><div id="q"></div></main>
+<script>
+const R=`#L1
+1 Điều kiện lao động là|Tổng thể yếu tố kỹ thuật, tổ chức, tự nhiên, xã hội trong quá trình lao động|Chỉ tiền lương và phúc lợi|Chỉ máy móc, thiết bị|Chỉ thời tiết nơi làm việc
+2 Yếu tố tác hại nghề nghiệp là|Yếu tố trong sản xuất có ảnh hưởng xấu đến sức khỏe người lao động|Mọi quy định của nhà máy|Yếu tố làm tăng năng suất|Chỉ các yếu tố gây cháy
+3 Yếu tố nguy hiểm là yếu tố|Gây mất an toàn, làm tổn thương hoặc tử vong trong lao động|Chỉ gây bệnh sau nhiều năm|Làm giảm chất lượng sản phẩm|Gây thiệt hại tài sản đơn thuần
+4 Yếu tố có hại là yếu tố|Gây bệnh tật, làm suy giảm sức khỏe trong lao động|Gây chấn thương tức thời|Chỉ làm hỏng máy|Không ảnh hưởng sức khỏe
+5 Tai nạn lao động là tai nạn|Gây tổn thương hoặc tử vong, gắn với công việc, nhiệm vụ lao động|Bất kỳ xảy ra với người lao động|Chỉ gây chết người|Do bệnh tích lũy lâu ngày
+6 Bệnh nghề nghiệp là bệnh|Phát sinh do điều kiện lao động có hại của nghề tác động|Lây giữa đồng nghiệp|Di truyền|Do tai nạn giao thông
+7 An toàn lao động là giải pháp phòng, chống|Tác động của yếu tố nguy hiểm|Tác động của yếu tố có hại gây bệnh|Thất thoát vật tư|Đình công
+8 Vệ sinh lao động là giải pháp phòng, chống|Tác động của yếu tố có hại gây bệnh, suy giảm sức khỏe|Tác động của yếu tố nguy hiểm gây chấn thương|Rác sinh hoạt ngoài nhà máy|Mất trộm
+9 Ý nghĩa của bảo hộ lao động|Chính trị, xã hội, kinh tế|Chỉ kinh tế|Chỉ chính trị|Chỉ hình thức pháp lý
+10 Tính chất của công tác bảo hộ lao động|Pháp lý, khoa học kỹ thuật, quần chúng|Kinh tế, văn hóa, thể thao|Bí mật, tự nguyện, tạm thời|Chỉ kỹ thuật
+11 Vai trò của bảo hộ lao động với phát triển bền vững doanh nghiệp|Giữ nguồn nhân lực, tăng năng suất, uy tín, giảm thiệt hại|Chỉ làm tăng chi phí|Chỉ để đối phó thanh tra|Không liên quan
+12 Đối tượng áp dụng Luật ATVSLĐ 2015|Người lao động (có hoặc không có hợp đồng), người sử dụng lao động, tổ chức cá nhân liên quan|Chỉ công nhân có hợp đồng|Chỉ doanh nghiệp nhà nước|Chỉ người lao động Việt Nam
+13 Quyền của người lao động làm việc theo hợp đồng|Được từ chối, rời bỏ nơi làm việc khi có nguy cơ rõ ràng đe dọa tính mạng, sức khỏe|Tự ý sửa quy trình|Không tham gia huấn luyện|Đổi phương tiện bảo vệ lấy tiền
+14 Nghĩa vụ của người sử dụng lao động|Xây dựng, thực hiện biện pháp ATVSLĐ; đóng bảo hiểm TNLĐ, BNN|Thu tiền phương tiện bảo vệ|Buộc làm việc khi có nguy cơ sự cố|Để công đoàn chịu toàn bộ
+15 Quyền, trách nhiệm của công đoàn cơ sở|Tham gia xây dựng, giám sát thực hiện kế hoạch, nội quy ATVSLĐ|Trả lương thay doanh nghiệp|Xử phạt hành chính|Cấp giấy phép kinh doanh
+16 Hành vi bị nghiêm cấm|Che giấu, khai báo sai về tai nạn lao động|Từ chối việc nguy hiểm đe dọa tính mạng|Báo cáo sự cố|Yêu cầu khám sức khỏe
+17 Ai xây dựng, ban hành nội quy, quy trình ATVSLĐ?|Người sử dụng lao động|Người lao động|Công đoàn cấp trên|Công an địa phương
+18 Trách nhiệm của người sử dụng lao động tại nơi làm việc|Bảo đảm nơi làm việc đạt yêu cầu, kiểm tra, đánh giá yếu tố nguy hiểm, có hại|Chỉ phát đồng phục|Chỉ xử lý khi đã có tai nạn|Giao người lao động tự lo
+19 Trách nhiệm của người lao động tại nơi làm việc|Chấp hành nội quy, dùng phương tiện được cấp, báo ngay nguy cơ|Tự quyết cách vận hành|Bỏ che chắn để làm nhanh|Chờ cuối tháng mới báo sự cố
+20 Khám sức khỏe cho người lao động (bình thường) ít nhất|1 lần/năm (nghề nặng nhọc, độc hại: 6 tháng/lần)|2 năm/lần|3 năm/lần|Chỉ khi tuyển dụng
+21 Nguyên tắc trang cấp phương tiện bảo vệ cá nhân|Đúng chủng loại, đủ số lượng, bảo đảm chất lượng; không phát tiền thay|Phát tiền để tự mua|Người lao động trả một nửa|Chỉ cấp khi có đoàn kiểm tra
+22 Nguyên tắc bồi dưỡng bằng hiện vật|Giúp tăng sức đề kháng, thải độc; thuận tiện, an toàn thực phẩm; không trả tiền thay|Trả bằng tiền vào lương|Phát gộp cuối năm|Chỉ cho quản lý
+23 Khai báo tai nạn, sự cố|Người biết phải báo ngay; người sử dụng lao động khai báo cơ quan có thẩm quyền theo quy định|Chỉ báo khi chết người, sau 1 tháng|Không cần nếu tự bồi thường|Chỉ công đoàn được báo
+24 Trách nhiệm đối với người bị TNLĐ, BNN|Sơ cứu, cấp cứu kịp thời và thanh toán chi phí y tế theo luật, trả đủ lương khi điều trị|Chấm dứt hợp đồng|Trừ lương thời gian điều trị|Chỉ thăm hỏi
+25 Bồi thường khi suy giảm từ 81% trở lên hoặc chết (không hoàn toàn do lỗi người lao động)|Ít nhất 30 tháng tiền lương|12 tháng|1,5 tháng|6 tháng
+26 Không được hưởng chế độ từ người sử dụng lao động khi tai nạn do|Cố ý tự hủy hoại sức khỏe, dùng ma túy trái phép, hoặc mâu thuẫn cá nhân không liên quan công việc|Lỗi vô ý nhỏ|Máy hỏng|Làm thêm giờ theo yêu cầu
+27 Nội dung chủ yếu của kế hoạch ATVSLĐ hằng năm|Kỹ thuật an toàn, PCCC, vệ sinh lao động, phương tiện bảo vệ, sức khỏe, huấn luyện|Kế hoạch doanh thu|Lịch du lịch|Chỉ mua đồng phục
+28 Đơn phương chấm dứt hợp đồng với lao động nữ mang thai, nghỉ thai sản, nuôi con dưới 12 tháng (câu 28 và 30)|Trái luật, trừ trường hợp đặc biệt luật định (vd doanh nghiệp chấm dứt hoạt động)|Luôn hợp pháp|Hợp pháp nếu báo trước 3 ngày|Hợp pháp nếu trả 1 tháng lương
+29 Bố mẹ đẻ qua đời thì được|Nghỉ 3 ngày hưởng nguyên lương (ông bà, anh chị em: 1 ngày không lương)|Nghỉ 1 ngày không lương|Không được nghỉ|Nghỉ 7 ngày hưởng lương
+#L2
+1 Nhiệm vụ của vệ sinh lao động|Nghiên cứu yếu tố có hại và đề ra biện pháp phòng ngừa bệnh, nâng cao khả năng lao động|Thiết kế sản phẩm|Tính lương|Sửa chữa máy
+2 Biện pháp phòng ngừa tác hại nghề nghiệp|Kỹ thuật công nghệ, vệ sinh, tổ chức lao động, y tế và bảo vệ cá nhân|Chỉ uống thuốc|Chỉ tăng lương|Chỉ kéo dài giờ nghỉ trưa
+3 5S gồm|Sàng lọc, sắp xếp, sạch sẽ, săn sóc, sẵn sàng|Sạch, sáng, sâu, sắc, sang|Sản xuất, sửa chữa, sơn, sấy, sắp|Siêng năng, sáng tạo, sẻ chia, sống, say mê
+3 Một mục tiêu của 5S|Môi trường an toàn, sạch sẽ, tránh lãng phí|Tăng giờ làm|Tăng tồn kho|Thay toàn bộ máy
+4 Vi khí hậu trong sản xuất gồm|Nhiệt độ, độ ẩm, bức xạ nhiệt, tốc độ gió|Bụi, ồn, rung|Ánh sáng, màu sắc|Áp suất hơi, điện áp
+4 Biện pháp chống vi khí hậu nóng|Cách nhiệt, thông gió, uống bù nước muối, nghỉ hợp lý|Đóng kín xưởng|Hạn chế uống nước|Tăng nguồn nhiệt
+5 Mức ồn cho phép trong 8 giờ|85 dBA, cực đại không quá 115 dBA|100 dBA|70 dBA, cực đại 90 dBA|115 dBA
+5 Thời gian tiếp xúc 4 giờ, mức ồn cho phép|90 dBA|95 dBA|100 dBA|85 dBA
+6 Tác hại chính của tiếng ồn|Giảm thính lực, điếc nghề nghiệp, rối loạn thần kinh, tim mạch|Bụi phổi|Bỏng da|Nhiễm độc chì
+7 Biện pháp chống ồn hiệu quả từ gốc|Giảm ồn tại nguồn (hiện đại hóa, bảo dưỡng máy)|Mở nhạc to hơn|Làm thêm ca|Tắt đèn
+8 Rung động là|Dao động cơ học của vật thể quanh vị trí cân bằng|Sóng điện từ|Dòng khí nóng|Bức xạ ion
+8 Tác hại của rung cục bộ kéo dài|Tổn thương mạch máu, thần kinh, xương khớp tay|Đục thủy tinh thể|Bụi phổi silic|Sạm da
+9 Vận tốc rung hiệu đính cho phép trong 8 giờ (theo TCVN) không quá|4 cm/s|40 cm/s|0,04 cm/s|400 cm/s
+10 Biện pháp chống rung|Cân bằng máy, đệm giảm chấn, găng và giày chống rung|Siết lỏng bệ máy|Tăng tốc độ quay|Bỏ móng máy
+11 Bụi là|Hạt vật chất rất nhỏ tồn tại lơ lửng hoặc lắng trong không khí|Chất khí không màu|Sóng âm|Chất lỏng bay hơi
+11 Tác hại điển hình của bụi|Bệnh bụi phổi, bệnh hô hấp, da, mắt|Điếc nghề nghiệp|Say rung|Đục thủy tinh thể do laser
+12 Biện pháp chống bụi|Bao kín thiết bị, hút bụi, làm ẩm, khẩu trang|Thổi khí nén tung bụi|Quét khô liên tục|Đóng kín cửa, tắt hút
+13 Mục đích thông gió|Chống nóng, khử bụi và hơi khí độc|Tăng tiếng ồn|Giữ hơi độc trong xưởng|Tiết kiệm nguyên liệu
+14 Phương pháp làm sạch khí thải|Hấp thụ, hấp phụ, thiêu đốt, ngưng tụ|Pha loãng bằng nước uống|Chôn lấp|Nén vào phòng làm việc
+15 Chiếu sáng rèn, dập, lắp ráp chi tiết lớn cần độ rọi khoảng|200 lux|20 lux|2000 lux|5000 lux
+16 Phòng ngừa phóng xạ|Giảm thời gian, tăng khoảng cách, che chắn|Tăng thời gian tiếp xúc|Đứng gần nguồn|Ăn uống tại khu nguồn
+16 Tác hại của phóng xạ liều cao|Tổn thương cơ quan tạo máu, ung thư, biến đổi gen|Chỉ mỏi cơ|Điếc|Bụi phổi bông
+17 Điện từ trường tác động lên người|Gây nóng mô, rối loạn thần kinh, tim mạch|Không tác động|Chỉ gây bụi phổi|Chỉ gây rung
+18 Biện pháp chống điện từ trường|Che chắn, tăng khoảng cách, giảm thời gian tiếp xúc|Tháo vỏ bọc nguồn|Đứng sát anten|Đeo khẩu trang vải
+19 Bệnh thường gặp do bụi ở Việt Nam|Bụi phổi silic, bụi phổi bông, viêm phế quản|Điếc, say nóng|Sốt rét|Loãng xương
+19 Ví dụ chống bụi ở xưởng đúc|Phun ẩm, chụp hút tại chỗ kèm lọc bụi|Dùng quạt thổi bụi sang tổ khác|Làm sạch cát khô ngoài trời không che|Chỉ treo biển cảnh báo
+20 Ảnh hưởng sinh lý của ồn và rung|Mệt mỏi, giảm tập trung, rối loạn thần kinh, tăng nguy cơ tai nạn|Tăng thính lực|Tăng sức đề kháng|Chỉ làm khát nước
+21 Biện pháp thông gió, lọc khí thải|Thông gió tự nhiên, cơ khí (chung, cục bộ) kết hợp lọc trước khi thải|Chỉ đóng cửa|Xả thẳng khí độc|Chỉ phun nước hoa
+22 Đặc tính chung của hóa chất độc|Xâm nhập qua hô hấp, da, tiêu hóa; độc tính tùy nồng độ, thời gian, cơ địa|Chỉ độc khi ở thể rắn|Luôn có mùi|Không tích lũy
+22 Nhiễm độc asen mạn tính thường gây|Sạm da, sừng hóa, tổn thương thần kinh, ung thư|Điếc|Bụi phổi silic|Say rung
+22 Phòng tránh nhiễm độc asen|Kín hóa quy trình, hút khí, bảo hộ, vệ sinh cá nhân, khám định kỳ|Ăn uống tại xưởng|Rửa tay bằng dung môi|Không cần giám sát
+#L3
+1 Tác động của dòng điện lên cơ thể|Nhiệt, điện phân, sinh học|Chỉ cơ học|Chỉ làm lạnh|Chỉ tác động ánh sáng
+2 Yếu tố ảnh hưởng mức nguy hiểm của điện|Cường độ, đường đi, thời gian, tần số, điện trở người|Màu dây điện|Giá thiết bị|Nhãn hiệu công tơ
+3 Nguyên nhân gây tai nạn điện|Chạm vật mang điện, hỏng cách điện, vi phạm quy trình|Dùng đúng bảo hộ|Nối đất đúng|Cắt điện trước khi sửa
+4 Các dạng tai nạn điện|Điện giật, chấn thương do điện (bỏng, hồ quang)|Chỉ cháy nhà|Chỉ mất điện|Ngộ độc, điếc
+5 Nguyên tắc chung an toàn điện|Ngăn tiếp xúc phần mang điện, cách điện, nối đất, cắt tự động|Làm việc khi tay ướt|Tăng điện áp|Bỏ cầu chì
+6 Biện pháp kỹ thuật an toàn điện|Nối đất, nối không, cắt điện tự động, cách điện, che chắn|Đấu tắt aptomat|Dùng dây trần|Sơn lại tủ điện
+7 Việc đầu tiên khi cấp cứu người bị điện giật|Tách nạn nhân khỏi nguồn điện an toàn (cắt điện)|Kéo bằng tay trần|Đổ nước lên người|Chờ xe cấp cứu, không làm gì
+8 Hóa chất độc là chất|Xâm nhập cơ thể gây hại sức khỏe, có thể tử vong|Chỉ có màu sẫm|Luôn gây nổ|Chỉ ở dạng khí
+9 Sự nhiễm độc hóa chất là|Trạng thái bệnh lý do chất độc xâm nhập cơ thể|Dị vật trong mắt|Mỏi cơ sau ca|Hỏng thiết bị chứa
+10 Ảnh hưởng cấp tính|Xảy ra nhanh sau tiếp xúc ngắn, liều cao|Sau nhiều năm, liều thấp|Chỉ ở thế hệ sau|Không có triệu chứng
+11 Ảnh hưởng mạn tính|Do tiếp xúc lặp lại lâu dài, biểu hiện chậm|Xuất hiện ngay rồi hết|Chỉ gây bỏng|Do một lần tiếp xúc liều cao
+12 Một cách phân nhóm hóa chất độc theo tác động|Kích thích, gây ngạt, gây mê, gây độc hệ thống, ung thư|Rẻ, đắt|Nội, ngoại|Cũ, mới
+13 Dạng tác hại của hóa chất|Độc cho sức khỏe, cháy, nổ, ô nhiễm môi trường|Chỉ mùi khó chịu|Chỉ ăn mòn sàn|Không gây hại nếu trong kho
+14 Nguyên tắc cơ bản phòng ngừa|Thay thế, che chắn cách ly, thông gió, bảo vệ cá nhân|Trộn chung để tiết kiệm|Bỏ nhãn|Lưu kho sát bếp
+15 Biện pháp ưu tiên trước nhất|Thay hóa chất độc bằng chất ít độc hơn|Tăng ca|Phát khẩu trang rồi giữ nguyên chất độc|Đổi màu thùng
+16 Phương pháp xử lý chất thải thông dụng|Cơ học, hóa lý, sinh học, thiêu đốt, chôn lấp hợp vệ sinh|Đổ xuống sông|Đốt lộ thiên|Để ngoài bãi trống
+17 Kiểm soát làm việc với hóa chất|Nhãn, phiếu an toàn hóa chất, quy trình, huấn luyện, giám sát|Truyền miệng|Không ghi chép|Ai cũng được pha chế
+18 Vùng nguy hiểm là|Không gian mà yếu tố nguy hiểm có thể tác động gây chấn thương|Toàn bộ thành phố|Nơi nghỉ giữa ca|Chỉ kho thành phẩm
+19 Nguyên nhân tai nạn trong cơ khí|Kỹ thuật, tổ chức, vệ sinh và con người|Chỉ do may rủi|Chỉ do thời tiết|Chỉ do nguyên liệu
+20 Biện pháp an toàn tức thời|Che chắn, điều khiển hai tay, cơ cấu ngăn sai sót|Chờ tai nạn rồi sửa|Chỉ thưởng tiền|Tăng tốc máy
+21 An toàn máy tiện|Kẹp chặt phôi, rút chìa mâm cặp, dùng kính, không đeo găng gạt phoi|Để chìa trên mâm cặp|Dùng tay gạt phoi|Đo khi trục đang quay
+22 An toàn máy phay|Gá chắc phôi và dao, dừng máy mới đo, dọn phoi|Đeo găng gần dao quay|Thổi phoi bằng miệng|Thay dao khi đang chạy
+23 Khe hở giữa đá mài và vỏ che chắn|10–15 mm|50–60 mm|0 mm|100 mm
+23 Vị trí đứng khi mài trên máy hai đá|Chếch sang một bên đá|Đối diện thẳng mặt đá|Sau máy|Tì người vào bệ tỳ
+24 An toàn máy đột, dập, cắt|Che vùng khuôn, điều khiển hai tay, dùng dụng cụ cấp phôi|Đưa tay vào khuôn|Tháo cảm biến|Đạp liên tục khi chỉnh khuôn
+25 Nguy cơ đặc trưng của thiết bị áp lực|Nổ, bỏng nhiệt, rò rỉ chất độc|Bụi bông|Đứt cáp|Rung tay
+26 Phòng ngừa sự cố thiết bị áp lực|Kiểm định, kiểm tra van an toàn, áp kế, người vận hành được đào tạo|Khóa van an toàn|Tăng áp quá định mức|Bỏ áp kế
+27 Thiết bị nâng hạ là thiết bị|Dùng để nâng, hạ, di chuyển tải trọng|Gia công cắt gọt|Chứa khí nén|Lọc bụi
+28 Sự cố thường gặp ở thiết bị nâng|Rơi tải, đứt cáp, đổ cẩu, va chạm điện|Bụi phổi|Nhiễm độc asen|Đục thủy tinh thể
+29 Yêu cầu an toàn thiết bị nâng|Kiểm định, không quá tải, thử phanh, cấm đứng dưới tải|Chở người trên móc|Nâng xiên kéo lê tải|Bỏ thiết bị hạn chế tải
+30 Điều kiện để xảy ra cháy|Chất cháy, chất oxy hóa, nguồn nhiệt|Chỉ chất cháy|Nước, gió, đất|Bụi và tiếng ồn
+31 Nguyên nhân gây cháy nổ trực tiếp|Ngọn lửa trần, tia lửa điện, ma sát, quá nhiệt|Ánh sáng đèn pin|Tiếng ồn|Độ ẩm cao
+32 Đặc tính của chất cháy thể hiện qua|Nhiệt độ chớp cháy, bốc cháy, giới hạn nồng độ cháy nổ|Màu sắc|Giá bán|Độ cứng
+33 Nguyên lý phòng cháy, nổ|Tách rời chất cháy, chất oxy hóa và mồi lửa|Tăng tốc độ cháy|Gom ba yếu tố lại|Chỉ chuẩn bị nước
+34 Phương tiện chữa cháy|Bình bột, bình CO2, nước, cát, hệ thống chữa cháy tự động|Xăng|Quạt công nghiệp|Khí oxy
+35 Phòng cháy thiết bị nhiệt, điện|Tránh quá tải, bảo dưỡng, cầu dao bảo vệ, để xa chất cháy|Câu móc điện|Phủ vải lên thiết bị nóng|Thay cầu chì bằng dây đồng
+36 Làm việc nơi nhiều bụi bông cần|Khẩu trang lọc bụi, mũ trùm tóc, quần áo gọn|Áo chì|Mặt nạ hàn|Ủng cách nhiệt
+37 Tránh kẹt tay ở máy chải, kéo sợi|Che chắn bộ phận quay, khóa liên động, dừng máy khi gỡ kẹt|Gỡ sợi khi máy chạy|Đeo găng rộng|Tháo nắp che
+38 Vì sao phải hút bụi xưởng sợi?|Giảm bệnh hô hấp và nguy cơ cháy nổ|Để tăng độ rung|Chỉ cho đẹp|Để tăng nhiệt độ
+39 Có được tự tháo nắp che máy sợi đang chạy?|Không, tuyệt đối cấm|Được nếu vội|Được nếu đeo găng|Được khi vắng tổ trưởng
+40 Phát hiện tia lửa điện khu sợi, làm đầu tiên|Ngắt điện khu vực, máy và báo động|Tạt nước vào tủ điện|Tiếp tục làm|Lấy bông che lại
+41 Vì sao khu dệt thoi cần sáng và thoáng?|Phát hiện lỗi, giảm mỏi mắt, giảm bụi, nóng|Tăng tiếng ồn|Làm sợi cháy nhanh|Không cần thiết
+42 Trước khi thay suốt, nối chỉ|Dừng máy hẳn|Tăng tốc máy|Đeo vòng tay|Chỉ giảm đèn
+43 Nguyên nhân tai nạn thường gặp ở máy dệt thoi|Thoi văng, kẹt tay do thiếu che chắn, thao tác khi máy chạy|Dùng nút bịt tai|Dừng máy đúng lúc|Bảo dưỡng định kỳ
+44 Giảm ồn cho công nhân dệt|Nút bịt tai hoặc chụp tai chống ồn|Kính râm|Khẩu trang vải|Găng cao su
+45 Máy dệt ồn, rung mạnh bất thường|Dừng máy, báo kỹ thuật|Chạy hết ca|Tự tháo khi đang chạy|Đè tay giữ máy
+46 Tiếp xúc hóa chất nhuộm cần|Găng, tạp dề, ủng chống hóa chất, kính, khẩu trang phù hợp|Áo cộc, dép|Chỉ mũ vải|Găng len
+47 Vì sao xưởng nhuộm cần hút khí?|Loại hơi hóa chất, nhiệt, ẩm|Giữ hơi độc|Làm bay màu vải|Tăng độ ồn
+48 Hóa chất nhuộm bắn vào mắt|Rửa ngay bằng nhiều nước sạch ít nhất 15 phút rồi đến cơ sở y tế|Dụi mạnh|Nhỏ hóa chất trung hòa|Đợi hết ca
+49 Bảo quản hóa chất nhuộm|Dán nhãn, nơi khô thoáng, để riêng chất kỵ nhau, xa nguồn nhiệt|Đựng vào chai nước uống|Xếp chung mọi loại|Phơi nắng
+50 Nguy cơ cháy nổ xưởng nhuộm chủ yếu từ|Hóa chất dễ cháy, oxy hóa mạnh, thiết bị nhiệt và điện|Nước sạch|Vải ướt|Ánh sáng tự nhiên`;
+let g="",A=[];for(const x of R.trim().split("\n")){if(x[0]=="#"){g=x.slice(1);continue}const p=x.split("|"),m=p[0].match(/^(\d+) (.*)/);A.push({g,n:+m[1],q:m[2],a:p.slice(1)})}
+const $=i=>document.getElementById(i),mix=a=>{a=[...a];for(let i=a.length;i--;){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let L,i,ok,bad,cur="Tất cả";
+function el(tag,text,parent){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function start(list){L=$("mx").checked?mix(list):[...list];i=ok=0;bad=[];show()}
+function show(){const q=$("q");q.textContent="";if(i>=L.length){$("s").textContent="";el("h2",`Đúng ${ok}/${L.length} câu`,q);if(bad.length)el("button",`Làm lại ${bad.length} câu sai`,q).onclick=()=>start(bad);el("button","Làm lại phần này",q).onclick=()=>pick(cur);return}
+const c=L[i];$("s").textContent=`Câu ${i+1}/${L.length}, đúng ${ok}. Đề cương: ${c.g}, câu ${c.n}${c.g=="L3"&&c.n>35?" (đáp án theo kiến thức chung)":""}`;el("h2",c.q,q).style.fontSize="1.15rem";
+const B=mix(c.a).map(t=>{const b=el("button",t,q);b.className="o";b.onclick=()=>{B.forEach(x=>{x.disabled=true;if(x.textContent==c.a[0])x.classList.add("ok")});if(t==c.a[0])ok++;else{b.classList.add("no");bad.push(c)}const nx=el("button",i+1<L.length?"Câu tiếp theo":"Xem kết quả",q);nx.onclick=()=>{i++;show()};nx.focus()};return b})}
+function pick(k){cur=k;for(const b of $("n").children)b.className=b.textContent==k?"on":"";start(A.filter(c=>k=="Tất cả"||c.g==k))}
+
+let T,E,P,end,k;
+function exam(){E=[];for(const [g,n] of [["L1",12],["L2",10],["L3",18]])E.push(...mix(A.filter(c=>c.g==g)).slice(0,n));if($("mx").checked)E=mix(E);
+E=E.map(c=>({...c,o:mix(c.a)}));P=Array(E.length);k=0;end=Date.now()+36e5;view(true);clearInterval(T);T=setInterval(tick,500);tick();one()}
+function view(on){$("n").hidden=on;$("ex").parentNode.hidden=on;$("mx").parentNode.parentNode.hidden=on}
+function tick(){const s=Math.max(0,Math.ceil((end-Date.now())/1000));$("tm").textContent=`Còn lại ${s/60|0}:${String(s%60).padStart(2,"0")}`;if(!s)finish()}
+function one(){const q=$("q"),c=E[k];q.textContent="";$("s").textContent=`Câu ${k+1}/${E.length}, đã làm ${P.filter(x=>x!=null).length}`;el("h2",c.q,q).style.fontSize="1.15rem";
+c.o.forEach(t=>{const b=el("button",t,q);b.className=P[k]==t?"o on":"o";b.onclick=()=>{P[k]=t;one()}});
+const r=el("nav","",q);const a=el("button","Câu trước",r);a.disabled=!k;a.onclick=()=>{k--;one()};const z=el("button","Câu tiếp theo",r);z.disabled=k==E.length-1;z.onclick=()=>{k++;one()};
+const m=el("nav","",q);m.style.margin="16px 0";E.forEach((_,j)=>{const b=el("button",j+1,m);b.style.minWidth="48px";if(P[j]!=null)b.style.background="#d9a90055";if(j==k)b.className="on";b.onclick=()=>{k=j;one()}});
+const n=el("button","Nộp bài",q);n.onclick=()=>{if(n.dataset.y)return finish();n.dataset.y=1;n.textContent=`Còn ${E.length-P.filter(x=>x!=null).length} câu chưa làm. Bấm lần nữa để nộp`};
+el("button","Thoát, không chấm điểm",q).onclick=()=>{clearInterval(T);$("tm").textContent="";view(false);pick(cur)}}
+function finish(){clearInterval(T);view(false);const q=$("q");q.textContent="";$("s").textContent="";$("tm").textContent="";
+const n=E.filter((c,j)=>P[j]==c.a[0]).length;el("h2",`Điểm ${(n/E.length*10).toFixed(2)}/10, đúng ${n}/${E.length} câu`,q);
+el("p",["L1","L2","L3"].map(g=>`${g}: ${E.filter((c,j)=>c.g==g&&P[j]==c.a[0]).length}/${E.filter(c=>c.g==g).length}`).join(", "),q);
+E.forEach((c,j)=>{el("h3",`${j+1}. ${c.q} (${c.g}, câu ${c.n})`,q).style.fontSize="1rem";c.o.forEach(t=>{const d=el("button",(t==P[j]?"Bạn chọn: ":"")+t,q);d.className="o"+(t==c.a[0]?" ok":t==P[j]?" no":"");d.disabled=true})});scrollTo(0,0)}
+$("ex").onclick=exam;
+["Tất cả","L1","L2","L3"].forEach(k=>el("button",k,$("n")).onclick=()=>pick(k));pick(cur);
+$("mx").onchange=()=>pick(cur);
+</script></html>
