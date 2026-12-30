@@ -5,7 +5,7 @@ button{font:inherit;color:inherit;background:var(--c);border:2px solid var(--l);
 <main><h1>Ôn tập An toàn và môi trường công nghiệp</h1><nav id="n"></nav><p><label><input type="checkbox" id="mx" checked> Trộn câu hỏi</label></p><p><button id="ex">Thi thử 40 câu, 60 phút</button></p><p id="tm" style="position:sticky;top:0;background:var(--bg);font-size:1.4rem;font-weight:700"></p><p id="s" aria-live="polite"></p><div id="q"></div></main>
 <script>
 const R=`#L1
-1 Điều kiện lao động là|Tổng thể yếu tố kỹ thuật, tổ chức, tự nhiên, xã hội trong quá trình lao động|Chỉ tiền lương và phúc lợi|Chỉ máy móc, thiết bị|Chỉ thời tiết nơi làm việc
+1 Điều kiện lao động là|Tổng thể yếu tố tự nhiên, xã hội, kinh tế, kỹ thuật, tổ chức trong quá trình lao động|Chỉ tiền lương và phúc lợi|Chỉ máy móc, thiết bị|Chỉ thời tiết nơi làm việc
 2 Yếu tố tác hại nghề nghiệp là|Yếu tố trong sản xuất có ảnh hưởng xấu đến sức khỏe người lao động|Mọi quy định của nhà máy|Yếu tố làm tăng năng suất|Chỉ các yếu tố gây cháy
 3 Yếu tố nguy hiểm là yếu tố|Gây mất an toàn, làm tổn thương hoặc tử vong trong lao động|Chỉ gây bệnh sau nhiều năm|Làm giảm chất lượng sản phẩm|Gây thiệt hại tài sản đơn thuần
 4 Yếu tố có hại là yếu tố|Gây bệnh tật, làm suy giảm sức khỏe trong lao động|Gây chấn thương tức thời|Chỉ làm hỏng máy|Không ảnh hưởng sức khỏe
@@ -16,7 +16,7 @@ const R=`#L1
 9 Ý nghĩa của bảo hộ lao động|Chính trị, xã hội, kinh tế|Chỉ kinh tế|Chỉ chính trị|Chỉ hình thức pháp lý
 10 Tính chất của công tác bảo hộ lao động|Pháp lý, khoa học kỹ thuật, quần chúng|Kinh tế, văn hóa, thể thao|Bí mật, tự nguyện, tạm thời|Chỉ kỹ thuật
 11 Vai trò của bảo hộ lao động với phát triển bền vững doanh nghiệp|Giữ nguồn nhân lực, tăng năng suất, uy tín, giảm thiệt hại|Chỉ làm tăng chi phí|Chỉ để đối phó thanh tra|Không liên quan
-12 Đối tượng áp dụng Luật ATVSLĐ 2015|Người lao động (có hoặc không có hợp đồng), người sử dụng lao động, tổ chức cá nhân liên quan|Chỉ công nhân có hợp đồng|Chỉ doanh nghiệp nhà nước|Chỉ người lao động Việt Nam
+12 Đối tượng áp dụng Luật ATVSLĐ 2015|Người lao động (kể cả không có hợp đồng, công chức, viên chức, lực lượng vũ trang), người sử dụng lao động, tổ chức cá nhân liên quan|Chỉ công nhân có hợp đồng|Chỉ doanh nghiệp nhà nước|Chỉ người lao động Việt Nam
 13 Quyền của người lao động làm việc theo hợp đồng|Được từ chối, rời bỏ nơi làm việc khi có nguy cơ rõ ràng đe dọa tính mạng, sức khỏe|Tự ý sửa quy trình|Không tham gia huấn luyện|Đổi phương tiện bảo vệ lấy tiền
 14 Nghĩa vụ của người sử dụng lao động|Xây dựng, thực hiện biện pháp ATVSLĐ; đóng bảo hiểm TNLĐ, BNN|Thu tiền phương tiện bảo vệ|Buộc làm việc khi có nguy cơ sự cố|Để công đoàn chịu toàn bộ
 15 Quyền, trách nhiệm của công đoàn cơ sở|Tham gia xây dựng, giám sát thực hiện kế hoạch, nội quy ATVSLĐ|Trả lương thay doanh nghiệp|Xử phạt hành chính|Cấp giấy phép kinh doanh
@@ -25,9 +25,9 @@ const R=`#L1
 18 Trách nhiệm của người sử dụng lao động tại nơi làm việc|Bảo đảm nơi làm việc đạt yêu cầu, kiểm tra, đánh giá yếu tố nguy hiểm, có hại|Chỉ phát đồng phục|Chỉ xử lý khi đã có tai nạn|Giao người lao động tự lo
 19 Trách nhiệm của người lao động tại nơi làm việc|Chấp hành nội quy, dùng phương tiện được cấp, báo ngay nguy cơ|Tự quyết cách vận hành|Bỏ che chắn để làm nhanh|Chờ cuối tháng mới báo sự cố
 20 Khám sức khỏe cho người lao động (bình thường) ít nhất|1 lần/năm (nghề nặng nhọc, độc hại: 6 tháng/lần)|2 năm/lần|3 năm/lần|Chỉ khi tuyển dụng
-21 Nguyên tắc trang cấp phương tiện bảo vệ cá nhân|Đúng chủng loại, đủ số lượng, bảo đảm chất lượng; không phát tiền thay|Phát tiền để tự mua|Người lao động trả một nửa|Chỉ cấp khi có đoàn kiểm tra
-22 Nguyên tắc bồi dưỡng bằng hiện vật|Giúp tăng sức đề kháng, thải độc; thuận tiện, an toàn thực phẩm; không trả tiền thay|Trả bằng tiền vào lương|Phát gộp cuối năm|Chỉ cho quản lý
-23 Khai báo tai nạn, sự cố|Người biết phải báo ngay; người sử dụng lao động khai báo cơ quan có thẩm quyền theo quy định|Chỉ báo khi chết người, sau 1 tháng|Không cần nếu tự bồi thường|Chỉ công đoàn được báo
+21 Nguyên tắc trang cấp phương tiện bảo vệ cá nhân|Đúng chủng loại, đúng đối tượng, đủ số lượng, bảo đảm chất lượng; không phát tiền thay|Phát tiền để tự mua|Người lao động trả một nửa|Chỉ cấp khi có đoàn kiểm tra
+22 Nguyên tắc bồi dưỡng bằng hiện vật|Tăng đề kháng, thải độc; thuận tiện, an toàn thực phẩm; thực hiện trong ca, ngày làm việc (trừ trường hợp đặc biệt)|Trả bằng tiền vào lương|Phát gộp cuối năm|Chỉ cho quản lý
+23 Khi xảy ra tai nạn, sự cố, ai phải báo và báo cho ai trước tiên?|Người bị nạn hoặc người biết báo ngay người phụ trách trực tiếp, người sử dụng lao động|Chỉ báo khi chết người, sau 1 tháng|Không cần nếu tự bồi thường|Chỉ công đoàn được báo
 24 Trách nhiệm đối với người bị TNLĐ, BNN|Sơ cứu, cấp cứu kịp thời và thanh toán chi phí y tế theo luật, trả đủ lương khi điều trị|Chấm dứt hợp đồng|Trừ lương thời gian điều trị|Chỉ thăm hỏi
 25 Bồi thường khi suy giảm từ 81% trở lên hoặc chết (không hoàn toàn do lỗi người lao động)|Ít nhất 30 tháng tiền lương|12 tháng|1,5 tháng|6 tháng
 26 Không được hưởng chế độ từ người sử dụng lao động khi tai nạn do|Cố ý tự hủy hoại sức khỏe, dùng ma túy trái phép, hoặc mâu thuẫn cá nhân không liên quan công việc|Lỗi vô ý nhỏ|Máy hỏng|Làm thêm giờ theo yêu cầu
@@ -70,8 +70,8 @@ const R=`#L1
 1 Tác động của dòng điện lên cơ thể|Nhiệt, điện phân, sinh học|Chỉ cơ học|Chỉ làm lạnh|Chỉ tác động ánh sáng
 2 Yếu tố ảnh hưởng mức nguy hiểm của điện|Cường độ, đường đi, thời gian, tần số, điện trở người|Màu dây điện|Giá thiết bị|Nhãn hiệu công tơ
 3 Nguyên nhân gây tai nạn điện|Chạm vật mang điện, hỏng cách điện, vi phạm quy trình|Dùng đúng bảo hộ|Nối đất đúng|Cắt điện trước khi sửa
-4 Các dạng tai nạn điện|Điện giật, chấn thương do điện (bỏng, hồ quang)|Chỉ cháy nhà|Chỉ mất điện|Ngộ độc, điếc
-5 Nguyên tắc chung an toàn điện|Ngăn tiếp xúc phần mang điện, cách điện, nối đất, cắt tự động|Làm việc khi tay ướt|Tăng điện áp|Bỏ cầu chì
+4 Ba dạng tai nạn điện theo giáo trình|Điện giật, đốt cháy điện do hồ quang, cháy nổ do điện|Điện giật, điếc, bụi phổi|Đốt cháy điện, say nóng, rung động|Mất điện, sụt áp, quá tải
+5 Quy tắc chung đảm bảo an toàn điện|Che chắn, chọn đúng điện áp, nối đất hoặc nối trung tính, dùng dụng cụ bảo vệ, kiểm tra cách điện|Che chắn là đủ, không cần kiểm tra|Luôn chọn điện áp cao nhất|Chỉ kiểm tra sau khi có sự cố
 6 Biện pháp kỹ thuật an toàn điện|Nối đất, nối không, cắt điện tự động, cách điện, che chắn|Đấu tắt aptomat|Dùng dây trần|Sơn lại tủ điện
 7 Việc đầu tiên khi cấp cứu người bị điện giật|Tách nạn nhân khỏi nguồn điện an toàn (cắt điện)|Kéo bằng tay trần|Đổ nước lên người|Chờ xe cấp cứu, không làm gì
 8 Hóa chất độc là chất|Xâm nhập cơ thể gây hại sức khỏe, có thể tử vong|Chỉ có màu sẫm|Luôn gây nổ|Chỉ ở dạng khí
@@ -85,7 +85,7 @@ const R=`#L1
 16 Phương pháp xử lý chất thải thông dụng|Cơ học, hóa lý, sinh học, thiêu đốt, chôn lấp hợp vệ sinh|Đổ xuống sông|Đốt lộ thiên|Để ngoài bãi trống
 17 Kiểm soát làm việc với hóa chất|Nhãn, phiếu an toàn hóa chất, quy trình, huấn luyện, giám sát|Truyền miệng|Không ghi chép|Ai cũng được pha chế
 18 Vùng nguy hiểm là|Không gian mà yếu tố nguy hiểm có thể tác động gây chấn thương|Toàn bộ thành phố|Nơi nghỉ giữa ca|Chỉ kho thành phẩm
-19 Nguyên nhân tai nạn trong cơ khí|Kỹ thuật, tổ chức, vệ sinh và con người|Chỉ do may rủi|Chỉ do thời tiết|Chỉ do nguyên liệu
+19 Nhóm nguyên nhân tai nạn trong sản xuất cơ khí|Thiết kế, chế tạo, bảo quản sử dụng, thiếu trang bị an toàn, tổ chức lao động, ý thức kỷ luật|Chỉ do thiết kế và chế tạo|Chỉ do ý thức người lao động|Chỉ do thời tiết và nguyên liệu
 20 Biện pháp an toàn tức thời|Che chắn, điều khiển hai tay, cơ cấu ngăn sai sót|Chờ tai nạn rồi sửa|Chỉ thưởng tiền|Tăng tốc máy
 21 An toàn máy tiện|Kẹp chặt phôi, rút chìa mâm cặp, dùng kính, không đeo găng gạt phoi|Để chìa trên mâm cặp|Dùng tay gạt phoi|Đo khi trục đang quay
 22 An toàn máy phay|Gá chắc phôi và dao, dừng máy mới đo, dọn phoi|Đeo găng gần dao quay|Thổi phoi bằng miệng|Thay dao khi đang chạy
@@ -117,14 +117,66 @@ const R=`#L1
 47 Vì sao xưởng nhuộm cần hút khí?|Loại hơi hóa chất, nhiệt, ẩm|Giữ hơi độc|Làm bay màu vải|Tăng độ ồn
 48 Hóa chất nhuộm bắn vào mắt|Rửa ngay bằng nhiều nước sạch ít nhất 15 phút rồi đến cơ sở y tế|Dụi mạnh|Nhỏ hóa chất trung hòa|Đợi hết ca
 49 Bảo quản hóa chất nhuộm|Dán nhãn, nơi khô thoáng, để riêng chất kỵ nhau, xa nguồn nhiệt|Đựng vào chai nước uống|Xếp chung mọi loại|Phơi nắng
-50 Nguy cơ cháy nổ xưởng nhuộm chủ yếu từ|Hóa chất dễ cháy, oxy hóa mạnh, thiết bị nhiệt và điện|Nước sạch|Vải ướt|Ánh sáng tự nhiên`;
+50 Nguy cơ cháy nổ xưởng nhuộm chủ yếu từ|Hóa chất dễ cháy, oxy hóa mạnh, thiết bị nhiệt và điện|Nước sạch|Vải ướt|Ánh sáng tự nhiên
+#L1
+2 Làm việc ở áp suất cao hoặc thấp, gần máy phát sóng cao tần thuộc|Vấn đề vệ sinh lao động có tính chất đặc biệt, có thể gây bệnh nghề nghiệp|Yếu tố không gây hại|Sự cố cháy nổ|Tai nạn giao thông
+20 Người làm nghề nặng nhọc, độc hại, người khuyết tật, chưa thành niên, cao tuổi được khám ít nhất|6 tháng/lần|12 tháng/lần|24 tháng/lần|3 tháng/lần
+25 Suy giảm khả năng lao động từ 5% đến 10% được bồi thường ít nhất|1,5 tháng tiền lương|5 tháng tiền lương|12 tháng tiền lương|30 tháng tiền lương
+25 Suy giảm từ 11% đến 80%: cứ tăng 1% được cộng thêm|0,4 tháng tiền lương|1 tháng tiền lương|0,1 tháng tiền lương|1,5 tháng tiền lương
+29 Anh, chị, em ruột kết hôn thì người lao động được|Nghỉ 1 ngày không hưởng lương, phải thông báo|Nghỉ 3 ngày hưởng lương|Nghỉ 1 ngày hưởng lương|Không được nghỉ
+#L2
+3 SEIRI (Sàng lọc) nghĩa là|Phân loại và loại bỏ thứ không cần thiết|Lau chùi máy|Duy trì thói quen|Sơn lại xưởng
+3 SEITON (Sắp xếp) nghĩa là|Bố trí đồ vật đúng chỗ, dễ tìm, dễ lấy|Loại bỏ đồ thừa|Khám sức khỏe|Tăng ca
+3 SHITSUKE (Sẵn sàng) nghĩa là|Tạo thói quen tự giác thực hiện 5S|Vứt bỏ phế liệu|Mua máy mới|Kiểm tra điện
+5 Thời gian tiếp xúc 2 giờ, mức âm cho phép|95 dBA|90 dBA|105 dBA|85 dBA
+5 Thời gian tiếp xúc 1 giờ, mức âm cho phép|100 dBA|95 dBA|110 dBA|90 dBA
+5 Thời gian tiếp xúc 15 phút, mức âm cho phép|110 dBA|100 dBA|120 dBA|95 dBA
+5 Phần thời gian còn lại trong ngày chỉ được tiếp xúc mức âm dưới|80 dBA|85 dBA|90 dBA|100 dBA
+14 Hạn chế của phương pháp ngưng tụ khi lọc khí thải|Không kinh tế, chỉ dùng khi áp suất hơi riêng phần cao|Dùng được cho mọi nồng độ với giá rẻ|Chỉ lọc được bụi|Làm tăng nhiệt khí thải
+15 Yêu cầu của môi trường ánh sáng công nghiệp|Đủ độ rọi, không chói lóa, hướng và màu phù hợp, ít nhấp nháy|Càng chói càng tốt|Chỉ cần ánh sáng màu đỏ|Đèn nhấp nháy để tỉnh táo
+17 Đặc điểm xuyên qua vật liệu xây dựng|Từ trường xuyên qua được, điện trường thì không|Điện trường xuyên qua, từ trường thì không|Cả hai tĩnh đều bị chặn hoàn toàn|Không loại nào tồn tại trong nhà
+19 Biện pháp phòng bụi cháy nổ|Theo dõi nồng độ bụi và cách ly mồi lửa|Tăng nồng độ bụi|Dùng lửa trần kiểm tra ống|Ngừng vệ sinh máy lọc
+19 Vật liệu thay thế để giảm bụi độc khi mài|Đá mài cacbuarun thay đá mài tự nhiên chứa SiO2|Đá tự nhiên nhiều SiO2|Cát khô|Amiăng
+#L3
+1 Dòng điện xoay chiều 50–60 Hz so với dòng một chiều|Nguy hiểm hơn|Ít nguy hiểm hơn|Như nhau hoàn toàn|Không gây tác hại
+1 Dòng xoay chiều 20–25 mA gây|Tay không rời được vật mang điện, đau, khó thở|Không cảm giác|Chỉ hơi ấm da|Chỉ tê nhẹ đầu ngón
+2 Điện áp tiếp xúc cho phép theo TCVN 4756-1989|42 V|110 V|220 V|380 V
+2 Điện áp tiếp xúc cho phép theo IEC ở phòng ẩm|25 V|50 V|12 V|110 V
+2 Điện trở người thường lấy để tính toán an toàn|1000 Ω|10 Ω|1 000 000 Ω|100 Ω
+2 Đường đi dòng điện có phân lượng qua tim lớn nhất|Đầu qua tay|Chân qua chân|Tay qua tay|Tay trái qua chân
+7 Được cứu ngay trong vòng 1 phút, tỷ lệ cứu sống khoảng|90%|10%|50%|30%
+7 Không cắt được nguồn hạ áp thì|Dùng sào, gậy tre, gỗ khô gạt dây điện|Dùng thanh sắt gạt dây|Nắm tay kéo trực tiếp|Dội nước
+14 Chất trong thùng không có nhãn thì|Tuyệt đối không sử dụng|Ngửi để đoán|Dùng thử một ít|Đoán theo hình dạng thùng
+20 Cơ cấu điều khiển hai tay nhằm|Ngăn một tay còn trong vùng nguy hiểm khi máy chạy|Tăng gấp đôi năng suất|Giảm tiếng ồn|Tiết kiệm điện
+20 Phương tiện tự hãm trên máy cắt gọt|Cữ hành trình, van thủy lực, rơ le|Biển quảng cáo|Quạt thông gió|Đèn trang trí
+22 Khi thay bánh răng máy phay phải|Tắt điện|Giảm tốc độ, vẫn chạy|Đeo găng tay len|Giữ trục bằng tay
+23 Khe hở giữa đá mài và bệ tỳ thường là|2–3 mm|10–15 mm|20–30 mm|0 mm
+23 Không được mài vật có bề dày nhỏ hơn|3 mm|10 mm|20 mm|50 mm
+23 Sau khi lắp đá mài, cho chạy không tải|10–15 phút|5 giây|2 giờ|Không cần chạy thử
+24 Nguyên nhân chủ yếu gây kẹp tay ở máy dập|Tay giữ phôi trên bàn máy tại vùng ép|Máy có che chắn|Dùng kẹp gắp phôi|Đã tắt máy
+25 Nổ thiết bị chịu áp lực do mất cân bằng áp suất là|Nổ vật lý (có thể kết hợp nổ hóa học)|Nổ bụi bông|Nổ hạt nhân|Chỉ là cháy âm ỉ
+26 Nguyên nhân làm áp suất tăng không kiểm soát|Van an toàn mất tác dụng|Áp kế mới kiểm định|Vận hành đúng quy trình|Xả áp định kỳ
+28 Nguyên nhân chủ yếu gây rơi tải|Nâng quá tải, cáp cũ đứt, phanh hoặc cóc hãm hỏng|Kiểm định đúng hạn|Tải nhẹ hơn định mức|Có người giám sát
+28 Nguyên nhân gây sập cần|Nối cáp sai, khóa cáp hỏng, phanh hỏng, nâng nặng ở tầm với xa|Hạ tải chậm|Bảo dưỡng định kỳ|Dùng cáp đúng tiêu chuẩn
+33 Nguyên lý chống cháy, nổ|Hạ thấp tốc độ cháy và phân tán nhanh nhiệt lượng|Tăng chất oxy hóa|Giữ nhiệt trong đám cháy|Thêm chất cháy
+#L1
+23 Người sử dụng lao động phải khai báo ngay với cơ quan quản lý lao động cấp tỉnh (hiện là Sở Nội vụ) khi tai nạn|Làm chết người hoặc bị thương nặng từ 2 người lao động trở lên|Chỉ làm xây xát nhẹ 1 người|Chỉ làm hỏng máy nhỏ|Người lao động đi muộn
+25 Người lao động bị tai nạn do lỗi của chính họ được trợ cấp ít nhất|40% mức bồi thường tương ứng|100% mức bồi thường|10% mức bồi thường|Không có khoản nào trong mọi trường hợp
+24 Thời hạn thực hiện bồi thường, trợ cấp sau khi có kết luận giám định y khoa|05 ngày|30 ngày|60 ngày|180 ngày
+16 Việc trả tiền thay cho bồi dưỡng bằng hiện vật là|Hành vi bị nghiêm cấm|Được khuyến khích|Được phép nếu hai bên đồng ý|Bắt buộc với ca đêm
+29 Người lao động kết hôn được nghỉ hưởng nguyên lương|3 ngày|1 ngày|5 ngày|7 ngày
+29 Con đẻ, con nuôi kết hôn thì người lao động được nghỉ hưởng nguyên lương|1 ngày|3 ngày|5 ngày|Không được nghỉ
+#L1
+23 Tai nạn lao động làm chết người: ngoài cơ quan lao động cấp tỉnh, hiện còn phải báo ngay cho|Công an cấp xã nơi xảy ra tai nạn|Công an cấp huyện|Tòa án nhân dân|Chỉ công đoàn cấp trên`;
 let g="",A=[];for(const x of R.trim().split("\n")){if(x[0]=="#"){g=x.slice(1);continue}const p=x.split("|"),m=p[0].match(/^(\d+) (.*)/);A.push({g,n:+m[1],q:m[2],a:p.slice(1)})}
+A.sort((a,b)=>a.g.localeCompare(b.g)||a.n-b.n);
 const $=i=>document.getElementById(i),mix=a=>{a=[...a];for(let i=a.length;i--;){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 let L,i,ok,bad,cur="Tất cả";
+const V="Luật ATVSLĐ 2015, Điều ",B="Bộ luật Lao động 2019, Điều ",LAW={12:V+"2",13:V+"6",14:V+"7",15:V+"10",16:V+"12",17:V+"15",18:V+"16",19:V+"17",20:V+"21",21:V+"23",22:V+"24",23:V+"34",24:V+"38",25:V+"38",26:V+"40",27:V+"76",28:B+"37, 137",29:B+"115"};
 function el(tag,text,parent){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
 function start(list){L=$("mx").checked?mix(list):[...list];i=ok=0;bad=[];show()}
 function show(){const q=$("q");q.textContent="";if(i>=L.length){$("s").textContent="";el("h2",`Đúng ${ok}/${L.length} câu`,q);if(bad.length)el("button",`Làm lại ${bad.length} câu sai`,q).onclick=()=>start(bad);el("button","Làm lại phần này",q).onclick=()=>pick(cur);return}
-const c=L[i];$("s").textContent=`Câu ${i+1}/${L.length}, đúng ${ok}. Đề cương: ${c.g}, câu ${c.n}${c.g=="L3"&&c.n>35?" (đáp án theo kiến thức chung)":""}`;el("h2",c.q,q).style.fontSize="1.15rem";
+const c=L[i];$("s").textContent=`Câu ${i+1}/${L.length}, đúng ${ok}. Đề cương: ${c.g}, câu ${c.n}${c.g=="L1"&&LAW[c.n]?" ("+LAW[c.n]+")":""}${c.g=="L3"&&c.n>35?" (đáp án theo kiến thức chung)":""}`;el("h2",c.q,q).style.fontSize="1.15rem";
 const B=mix(c.a).map(t=>{const b=el("button",t,q);b.className="o";b.onclick=()=>{B.forEach(x=>{x.disabled=true;if(x.textContent==c.a[0])x.classList.add("ok")});if(t==c.a[0])ok++;else{b.classList.add("no");bad.push(c)}const nx=el("button",i+1<L.length?"Câu tiếp theo":"Xem kết quả",q);nx.onclick=()=>{i++;show()};nx.focus()};return b})}
 function pick(k){cur=k;for(const b of $("n").children)b.className=b.textContent==k?"on":"";start(A.filter(c=>k=="Tất cả"||c.g==k))}
 
